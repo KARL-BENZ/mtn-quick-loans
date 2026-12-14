@@ -1,0 +1,17 @@
+
+# Private logs
+php-error.log
+
+# Telegram diagnostic scripts
+telegram-test.php
+telegram-check.php
+verify-telegram.php
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db

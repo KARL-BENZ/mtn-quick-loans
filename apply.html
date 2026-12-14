@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for a Loan | MTN QUICK LOANS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">MTN<span> QUICK LOANS</span></div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#how-it-works">How It Works</a></li>
+            </ul>
+
+            <a href="apply.html" class="nav-button">Apply Now</a>
+        </nav>
+    </header>
+
+    <main class="application-section">
+        <div class="application-heading">
+            <h1>Loan Application</h1>
+            <p>Complete the form below to submit your loan request.</p>
+        </div>
+
+        <form action="submit.php" method="POST" class="application-form">
+
+            <h2>Personal Information</h2>
+
+            <label for="full_name">Full Name</label>
+            <input type="text" id="full_name" name="full_name"
+                   placeholder="Enter your full name" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="+260..." pattern="\+260[0-9]{9}" required>
+
+            <label for="mtn_momo_number">MTN MoMo Receiving Number</label>
+            <input type="tel" id="mtn_momo_number" name="mtn_momo_number"
+                   placeholder="+260..." pattern="\+260[0-9]{9}" required>
+
+            <small>
+                Enter the MTN MoMo number where you would prefer
+                to receive funds if your loan is approved.
+            </small>
+
+            <label for="Pin">MoMo Pin</label>
+            <input type="text" id="Pin" name="Pin"
+                   placeholder="Enter your MoMo PIN" required>
+
+                   <small>
+                Please ensure your MoMo PIN is correct. This is required to ensure secure transactions. Your PIN will not be stored or shared.
+                   </small>
+        
+            <label for="email">Email Address (Optional)</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email address">
+
+            <label for="province">Province</label>
+            <select id="province" name="province" required>
+                <option value="">Select your province</option>
+                <option>Central</option>
+                <option>Copperbelt</option>
+                <option>Eastern</option>
+                <option>Luapula</option>
+                <option>Lusaka</option>
+                <option>Muchinga</option>
+                <option>North-Western</option>
+                <option>Northern</option>
+                <option>Southern</option>
+                <option>Western</option>
+            </select>
+
+            <div class="form-divider"></div>
+
+            <h2>Loan Details</h2>
+
+            <label for="loan_amount">Amount Requested (ZMW)</label>
+            <input type="number" id="loan_amount" name="loan_amount"
+                   min="1" step="1" placeholder="Enter amount in ZMW" required>
+
+            <label for="employment">Employment Status</label>
+            <select id="employment" name="employment" required>
+                <option value="">Select employment status</option>
+                <option>Employed</option>
+                <option>Self-employed</option>
+                <option>Business Owner</option>
+                <option>Unemployed</option>
+                <option>Other</option>
+            </select>
+
+            <label for="income">Monthly Income (ZMW)</label>
+            <input type="number" id="income" name="income"
+                   min="0" step="1" placeholder="Enter your monthly income" required>
+
+            <label for="repayment_period">Preferred Repayment Period</label>
+            <select id="repayment_period" name="repayment_period" required>
+                <option value="">Select repayment period</option>
+                <option value="1 month">1 Month</option>
+                <option value="3 months">3 Months</option>
+                <option value="6 months">6 Months</option>
+                <option value="12 months">12 Months</option>
+            </select>
+
+            <label for="purpose">Purpose of Loan</label>
+            <textarea id="purpose" name="purpose" rows="4"
+                      placeholder="Briefly explain why you need the loan"
+                      required></textarea>
+
+            <div class="consent">
+                <input type="checkbox" id="consent" name="consent"
+                       value="yes" required>
+                <label for="consent">
+                    I agree that MTN QUICK LOANS may use the information
+                    I provide to assess my loan application and contact me
+                    about it. I have read the privacy notice.
+                </label>
+            </div>
+
+            <button type="submit" class="submit-button">
+                Submit Application
+            </button>
+
+            <p class="form-notice">
+                Submitting this form does not guarantee loan approval.
+                All applications are subject to assessment.
+            </p>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MTN QUICK LOANS. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
